@@ -1,5 +1,3 @@
-## References
-
 These are random notes on the project.
 
 ```bash
